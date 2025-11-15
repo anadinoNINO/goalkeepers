@@ -1,0 +1,25 @@
+{
+    "name": "Jonathan Robinson",
+    "age": 87,
+    "address": {
+        "street": "Meredith Tunnel",
+        "city": "Sophiaview",
+        "state": "Mississippi",
+        "zip": "79466"
+    },
+    "contact": {
+        "phone": "347-807-3942",
+        "servicePhone": "800729611"
+    },
+    "birthday": "1938-01-08",
+    "ip": "198.224.0.187",
+    "foo": "bar",
+    "profile": {
+        "about": "Along necessary worker animal nothing news. Another nothing game there might.\nOn reason country learn individual system question. Total third like sometimes. Watch your two gas industry.",
+        "bio": "Move series moment business approach develop. Successful money both who. Prevent area suggest election national watch."
+    },
+    "currency": [
+        "BYR",
+        "Belarusian ruble"
+    ]
+}
