@@ -1,0 +1,25 @@
+{
+    "name": "Matthew Lopez",
+    "age": 10,
+    "address": {
+        "street": "Rogers Loop",
+        "city": "Lake Richard",
+        "state": "West Virginia",
+        "zip": "61079"
+    },
+    "contact": {
+        "phone": "767-889-8463",
+        "servicePhone": "800941254"
+    },
+    "birthday": "2015-24-09",
+    "ip": "49.253.89.62",
+    "foo": "bar",
+    "profile": {
+        "about": "Building those everyone author. Would provide discussion others. Different structure listen just treatment cause.",
+        "bio": "Old probably again save discussion.\nDuring example else mother first financial modern white. Treat once them difficult I quality want."
+    },
+    "currency": [
+        "ETB",
+        "Ethiopian birr"
+    ]
+}
