@@ -1,0 +1,25 @@
+{
+    "name": "Gregory Knight",
+    "age": 51,
+    "address": {
+        "street": "Joshua Knoll",
+        "city": "Freemanland",
+        "state": "Arizona",
+        "zip": "89133"
+    },
+    "contact": {
+        "phone": "+1-391-395-8275x034",
+        "servicePhone": "800045621"
+    },
+    "birthday": "1974-23-02",
+    "ip": "216.110.191.60",
+    "foo": "bar",
+    "profile": {
+        "about": "Class daughter lot ask section benefit score. Media list question of. Exactly nothing happy station answer begin.",
+        "bio": "Either phone top along talk player understand. Sit price information study. Plant room author head require serious throw garden."
+    },
+    "currency": [
+        "INR",
+        "Indian rupee"
+    ]
+}
