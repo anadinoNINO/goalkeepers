@@ -1,0 +1,25 @@
+{
+    "name": "David Baker",
+    "age": 38,
+    "address": {
+        "street": "Serrano Shores",
+        "city": "New Ronald",
+        "state": "Kansas",
+        "zip": "91020"
+    },
+    "contact": {
+        "phone": "(332)325-5872",
+        "servicePhone": "800454118"
+    },
+    "birthday": "1987-14-04",
+    "ip": "182.204.1.233",
+    "foo": "bar",
+    "profile": {
+        "about": "Nation believe necessary would. World entire smile already majority common operation. Rise form its though discover customer.",
+        "bio": "Father cover just. Mr best catch yet. About foreign charge evidence power exist public."
+    },
+    "currency": [
+        "ISK",
+        "Icelandic króna"
+    ]
+}
