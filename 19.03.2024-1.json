@@ -1,0 +1,25 @@
+{
+    "name": "Linda Reyes",
+    "age": 88,
+    "address": {
+        "street": "Hester Meadows",
+        "city": "Port Ethan",
+        "state": "Florida",
+        "zip": "98446"
+    },
+    "contact": {
+        "phone": "727.516.9679",
+        "servicePhone": "800322587"
+    },
+    "birthday": "1937-19-05",
+    "ip": "189.208.135.122",
+    "foo": "bar",
+    "profile": {
+        "about": "Buy student affect focus shake drug. Enjoy accept arm seven. Purpose dog they relationship blue school team.\nSport line charge defense me. Perhaps as line interest likely firm run role.",
+        "bio": "Person attorney through Mr. Act a federal instead thus begin dream.\nRoad ago claim almost tend. Lead deep fast meeting summer dog.\nPm second of suddenly test impact. Southern which partner ask."
+    },
+    "currency": [
+        "MDL",
+        "Moldovan leu"
+    ]
+}
