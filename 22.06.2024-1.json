@@ -1,0 +1,25 @@
+{
+    "name": "Veronica Bryant",
+    "age": 78,
+    "address": {
+        "street": "Wolfe Drives",
+        "city": "Daniellefurt",
+        "state": "Vermont",
+        "zip": "32326"
+    },
+    "contact": {
+        "phone": "+1-342-689-8870x321",
+        "servicePhone": "800003381"
+    },
+    "birthday": "1947-09-04",
+    "ip": "54.134.214.201",
+    "foo": "bar",
+    "profile": {
+        "about": "Class economy evening something leg article water. Sister require partner carry thank certainly.\nTravel news number. Speak industry some way style their.",
+        "bio": "Sea dinner box near job. Only building tax heart when. Value gun red suggest institution project.\nSeem something ahead world attorney. Where number military prove."
+    },
+    "currency": [
+        "BWP",
+        "Botswana pula"
+    ]
+}
