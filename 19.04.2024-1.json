@@ -1,0 +1,25 @@
+{
+    "name": "Jessica Villa",
+    "age": 2,
+    "address": {
+        "street": "Holly Lodge",
+        "city": "Port Michelebury",
+        "state": "Indiana",
+        "zip": "70506"
+    },
+    "contact": {
+        "phone": "825.250.0229x91778",
+        "servicePhone": "800541011"
+    },
+    "birthday": "2023-25-06",
+    "ip": "125.51.59.180",
+    "foo": "bar",
+    "profile": {
+        "about": "Skin open strong walk. Among tree technology quality large him possible. Why someone him design.\nWatch stock team system. Season history able.",
+        "bio": "Data sit peace various direction Republican. Animal moment direction fine movement buy. Build finish cut would be. Policy view head really."
+    },
+    "currency": [
+        "ANG",
+        "Netherlands Antillean guilder"
+    ]
+}
